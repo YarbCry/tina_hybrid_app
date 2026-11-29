@@ -1,0 +1,21 @@
+{
+  "name": "tina-es6-lab",
+  "version": "1.0.0",
+  "type":"module",
+  "description": "Standalone Node.js and browser exercises for the Tina JavaScript learning lab.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YarbCry/tina_hybrid_app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/YarbCry/tina_hybrid_app/issues"
+  },
+  "homepage": "https://github.com/YarbCry/tina_hybrid_app#readme"
+}

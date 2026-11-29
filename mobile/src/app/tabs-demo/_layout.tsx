@@ -1,0 +1,26 @@
+import { router } from 'expo-router';
+import { Tabs } from 'expo-router/js-tabs';
+import { Pressable, Text } from 'react-native';
+
+import { accent } from '@/lessons/practice-style';
+
+export default function TabsDemoLayout() {
+  return (
+    <Tabs
+      screenOptions={{
+        tabBarActiveTintColor: accent,
+        headerRight: () => (
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => router.dismissTo('/')}
+            className="mr-4 px-2 py-3">
+            <Text style={{ color: accent, fontWeight: '600' }}>Back to lesson</Text>
+          </Pressable>
+        ),
+      }}>
+      <Tabs.Screen name="index" options={{ title: 'Home' }} />
+      <Tabs.Screen name="notifications" options={{ title: 'Notifications' }} />
+      <Tabs.Screen name="settings" options={{ title: 'Settings' }} />
+    </Tabs>
+  );
+}
